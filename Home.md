@@ -6,6 +6,6 @@ When you first join MC Earth, you spawn in the spawn world, then enter a portal 
 
 Gameplay on MC Earth revolves around the popular plugin Towny, allowing players to create Towns and Nations. You are encouraged to join an existing Town, or take on the challenge of founding your own. Towns are the only method of claiming land and guaranteeing the safety of your creations.
 
-There is no teleportation on NC Eartg, other than traveling to public towns. You may do so using the command /t spawn <town>; however, some towns may not allow outsiders to visit their spawn.
+There is no teleportation on MC Earth, other than traveling to public towns. You may do so using the command /t spawn <town>; however, some towns may not allow outsiders to visit their spawn.
 
 Make sure to familiarize yourself with the rules:
