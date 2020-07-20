@@ -16,7 +16,7 @@ Please familiarize yourself with the rules of the server. Any violation of the r
   * Player beds
   * Blocks of minerals and ores
   * Spawners
-    * Players can protect their spawners using a **silk touch pickaxe** and placing it in a claimed plot with mobs toggled on. To toggle mobs spawns for a specific plot, type the command **/plot toggle mobs**
+    * Players can mine spawners by using a **silk touch pickaxe** and place it in a claimed plot with mobs toggled on. The only exception to this is that blaze spanwers can not be mined since they are too powerful. To toggle mobs spawns for a specific plot, type the command **/plot toggle mobs**
   * Beacons
   * Animals, crops, trees, and other automated farms that are built outside of claimed areas
   * Redstone creations and anything powered with redstone such as hoppers, noteblocks, etc.
