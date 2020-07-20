@@ -8,4 +8,4 @@ Gameplay on MC Earth revolves around the popular plugin Towny, allowing players 
 
 There is no teleportation on MC Earth, other than traveling to public towns. You may do so using the command /t spawn <town>; however, some towns may not allow outsiders to visit their spawn.
 
-Make sure to familiarize yourself with the rules:
+Make sure to familiarize yourself with the rules which can be found on the rules page.
