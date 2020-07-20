@@ -1,0 +1,1 @@
+Please familiarize yourself with the rules of the server. Any violation of the rules will result in a warning from staff followed by bans. If the rule broken is severe, then the ban will be immediate.
