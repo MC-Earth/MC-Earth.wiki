@@ -1,6 +1,6 @@
 # Welcome to the MC Earth wiki!
 ## Joining the Server
-Connect to MC Earth by adding mcearth.mm.gg to your list of Minecraft multiplayer servers. The server is currently running on 1.15.2 but will be updating to 1.16 in the near future.
+Connect to MC Earth by adding **mcearth.mm.gg** to your list of Minecraft multiplayer servers. The server is currently running on 1.15.2 but will be updating to 1.16 in the near future.
 ## On the Server
 When you first join MC Earth, you spawn in the spawn world, then enter a portal that will randomly spawn you somewhere on a map of Earth. You can easily locate your position by visitng our this [link](http://38.91.101.149:42060/). Alternatively, you may use the command /location to see where you are relative to real life!
 
