@@ -1,0 +1,1 @@
+To join an existing town,
