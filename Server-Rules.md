@@ -22,7 +22,7 @@ Please familiarize yourself with the rules of the server. Any violation of the r
   * Redstone creations and anything powered with redstone such as hoppers, noteblocks, etc.
   * Enchanting tables, anvils, grindstones, and bookshelves
 * Traiding items for real life money is not allowed. If anyone comes up to you and offers real life money for ingame items, please report them to a staff member immediately.
-* Intentionally trapping, killing, or spawn camping another player is not allowed. 
+* Intentionally trapping, killing, or spawn camping another player is not allowed. Tracking a player down using dynmap is allowed and can only be done once. You may take any items you want. Tracking down new players to the server and waiting for their newbie protection to expire is not allowed.
 * Preventing towns from expanding by intentionally claiming land around their claims is not allowed.
 * Major terraforming of the map is not allowed. If you need to collect resources, enter the resource world to do so. If you destroy trees in the main world, replant them. Clearing land for builds is acceptable, but clearing out entire countries for resources and not fixing it is not allowed.
 * Map art is allowed in Antarctica if there are no claimed areas nearby. Map art can also be built in the resources world in desert, tundra, and ocean biomes. Map are can not contain nudity, sexual content, racist imagery, offensive language, or anything else that breaks our guidelines.
