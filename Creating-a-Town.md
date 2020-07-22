@@ -1,2 +1,4 @@
 ## Creating a Town
 To create your own town, you must have at least 64 gold ingots in your personal vault. These ingots can be obtained by a combination of mining for them and daily voting. Once you have 64 gold ingots, you can start a town by using the command **/town new {townname}**. Keep in mind that the daily upkeep for towns is 5 gold ingots which can easily be obtained from daily voting. The daily upkeep does not change with the number of residents in your town.
+
+For a very detailed outline of more features that are involved with towny, check out this [link](https://github.com/TownyAdvanced/Towny/wiki/How-Towny-Works).
