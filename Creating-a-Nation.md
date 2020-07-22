@@ -1,1 +1,2 @@
-To create a nation,
+## Creating a Nation
+To create a nation, you must first have your own town. You can not be a part of someone else's town and create a nation. The only players who can create a nation are mayors. You must have 100 gold ingots in your town or personal vault to form a nation. To create your nation, type the command **/nation new {nationname}**. The daily upkeep for nations is 10 gold ingots, all of which can be obtained by daily voting for the server. The price of the daily upkeep for nations does not change with the number of residents or towns that are a part of the nation.
