@@ -1,0 +1,5 @@
+## Deposition Gold
+To deposit gold, you first need to have your personal, town, or nation vault created. To deposit gold into your personal vault, type the command **/money deposit #**, replacing the # with the amount of gold ingots you want to deposit. Gold blocks can also be deposited as they are equal to 9 gold ingots. To deposit gold into your town vault, type the command **/t deposit #**. To deposit gold into your nation vault, type the command **/n deposit #**
+
+## Withdrawing Gold
+To withdraw gold, you need to have gold inside of your personal, town, or nation vault. To withdraw gold from your personal vault, type the command **/money withdraw #**. To withdraw gold from your town vault, type the command **/t withdraw #**. To withdraw gold from your nation vault, type the command **/n withdraw #**.
