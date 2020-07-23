@@ -9,6 +9,7 @@ Please familiarize yourself with the rules of the server. Any violation of the r
 
 ## Gameplay:
 * Bypassing the AFK kick feature will not be tolerated.
+* AFK fishing is strictly not allowed due to how overpowered it can be and because it was nerfed in 1.16. Anyone found to have created an AFK fish farm will be punished
 * Attempting to cause major server lag will result in a ban. 
 * The act of intentionally griefing is not allowed. Lavacasts, as an example, will result in a permanent ban since it is an intentional grief to another player's build.
 * Raiding unclaimed territory or towns that have fallen into ruin is allowed. The following structures are allowed to be raided:
