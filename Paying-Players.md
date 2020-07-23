@@ -1,0 +1,2 @@
+**Paying Players
+To pay another player, you must have enough money on your person by withdrawing an amount from your personal vault. Do not withdraw money from the nation or town vault to pay another player unless given permission from the mayor of the town or nation. Type the following command to pay another player: **/money pay # playername**, substituting the # with the amount of gold you want to pay and the playername with the name of the player you are paying.
